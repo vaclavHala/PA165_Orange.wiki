@@ -1,0 +1,1 @@
+![Use Case Diagram](https://is.muni.cz/www/409956/orangeUse.png)
