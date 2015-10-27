@@ -1,0 +1,1 @@
+![Class Diagram](https://is.muni.cz/www/409956/orangeClass.png)
